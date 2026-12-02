@@ -1,0 +1,44 @@
+# Web Framework
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+python-multipart==0.0.20
+
+# Database
+sqlalchemy[asyncio]==2.0.36
+aiosqlite==0.20.0
+alembic==1.16.5
+
+# AI
+openai==1.59.5
+httpx==0.28.1
+
+# Config
+pyyaml==6.0.2
+pydantic==2.10.4
+pydantic-settings==2.7.1
+
+# Video Processing
+# ffmpeg-python==0.2.0  # Phase 3
+
+# Task Queue (Phase 3)
+# celery==5.4.0
+# redis==5.2.1
+
+# Utilities
+python-slugify==8.0.4
+Pillow==11.1.0
+numpy>=1.26.4,<3
+
+# 角色一致性人脸对比（可选重依赖；未安装时自动降级，face-consistency available=false）
+# 设置 DF_FACE_MODEL_DIR 指向自行取得授权的本地 ONNX 文件后才会启用。
+# pip install insightface==0.7.3 onnxruntime opencv-python-headless
+# insightface==0.7.3
+# onnxruntime==1.19.2
+# opencv-python-headless==4.10.0.84
+
+# JWT (Kling AI 鉴权)
+pyjwt>=2.8.0
+
+# Testing
+pytest>=8.0
+pytest-asyncio>=0.23
