@@ -2,7 +2,19 @@
 
 DramaForge 是一个在本机运行的短剧和漫剧创作工作台。你可以从一句创意开始写分集剧本、拆分镜头，在时间线上逐镜调整，再把画面、配音和字幕合成为视频。前端使用 Vue 3 和 Vite，后端使用 FastAPI 和 SQLite，视频处理依赖 FFmpeg。
 
-## 在本地启动
+## 快速试玩
+
+从 [v0.1.1 下载页](https://github.com/744813095/dramaforge-ai-community/releases/tag/v0.1.1) 下载 `DramaForge-AI-v0.1.1-Local-Quickstart-Fixed.zip` 并完整解压。通过 Git 克隆本仓库后，也可以直接使用根目录下的同名启动文件。
+
+1. 安装 [Python 3.12](https://www.python.org/downloads/) 和 [Node.js 22 或更新版](https://nodejs.org/en/download)（含 npm）。
+2. Windows 双击 `Start-DramaForge.cmd`，macOS 双击 `Start-DramaForge.command`。Linux 在项目根目录运行 `sh Start-DramaForge.command`。
+3. 首次启动需要联网安装依赖。后端依赖从官方 PyPI 下载，安装完成后终端会显示本地地址，浏览器会打开试玩页。使用时保留终端窗口，结束时按 Ctrl+C。
+
+**第一步无需 API Key。** 在「Agnes 提示词工坊」选「纯文字生成」，填一个人物、地点和事件，再给两个镜头各写一句动作。点「生成提示词」就能看到可复制的分镜描述。也可以去「项目管理」新建一个项目。
+
+仪表盘首次显示「需配置」属正常状态。要让 AI 写剧本，在「AI 配置」添加并设为默认文本服务。需要自动生成视频片段时，再配置默认视频服务。合成 MP4 时另需 FFmpeg 和 ffprobe。
+
+## 手动启动
 
 准备 Python 3.12、Node.js 22（含 npm）。如需合成视频，请另外安装 FFmpeg 和 ffprobe，并确认两者能在终端中运行。以下命令适用于 macOS 和 Linux，从仓库根目录开始。
 

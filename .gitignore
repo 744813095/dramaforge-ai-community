@@ -13,3 +13,4 @@ backend/data/
 *.db-*
 *.sqlite*
 *.log
+.dramaforge/
